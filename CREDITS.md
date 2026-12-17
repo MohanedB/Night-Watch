@@ -1,8 +1,10 @@
 # Night Watch · Credits
 
-[Back to the gallery](README.md)
+[Back to the gallery](README.md) · [Galerie en français](README.fr.md)
 
-**Project and gameplay direction** · Mohaned Bouzaidi
+**Game Programmer** · [Mohaned Bouzaidi](https://github.com/MohanedB)
+
+Mohaned also directed the game design, playtested both modes and tuned the starting equipment, weapon handling and wave progression.
 
 Night Watch grew from a multiplayer course prototype based on Unreal Engine’s First Person Shooter variant. The fictional Montréal street plan, storefronts, clock district, tram sequence and two game modes were developed for this project. The footage also features work by the creators below. Third-party assets belong to their respective creators and remain subject to their own terms.
 
