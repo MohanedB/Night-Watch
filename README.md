@@ -2,18 +2,20 @@
 
 **Montréal, 1941** · First-person survival · Unreal Engine 5.7 · Windows
 
+**Game Programmer** · [Mohaned Bouzaidi](https://github.com/MohanedB) · [Full credits](CREDITS.md) · [Français](README.fr.md)
+
 [![A broken-down taxi burns in the rain outside Le Phare, opposite the green florist’s kiosk.](media/le-phare.jpg)](https://raw.githubusercontent.com/MohanedB/Night-Watch/main/media/night-watch-gameplay.mp4)
 
 At midnight, a tram rolls into Le Phare without a driver. You have a pistol, thirty rounds and a choice. Spend your first 400 points on another weapon, or open the shutters and find out where the music is coming from.
 
-## Watch the game
+## Gameplay videos
 
 | [Zombies and Extraction · 1:47](https://raw.githubusercontent.com/MohanedB/Night-Watch/main/media/night-watch-gameplay.mp4) | [All 15 weapons · 0:30](https://raw.githubusercontent.com/MohanedB/Night-Watch/main/media/night-watch-arsenal.mp4) |
 | :--- | :--- |
 | [![Crossing the wet square by the station clock after wave two](media/clock-square.jpg)](https://raw.githubusercontent.com/MohanedB/Night-Watch/main/media/night-watch-gameplay.mp4) | [![Looking through the crescent sight of the Lunette at the station shutters](media/lunette.jpg)](https://raw.githubusercontent.com/MohanedB/Night-Watch/main/media/night-watch-arsenal.mp4) |
 | Start in the Passage, fight through five waves, then head to Blackwater Quay at **1:03** for a timed raid. | Compare hip fire, sights and sound from the starting pistol to the Carillon’s three-round burst. |
 
-Both links open MP4 files with game audio. Some browsers download them. The first reel combines staged in-engine camera moves with recorded playtests from build 1.0.47. The second uses a scripted weapon demonstration in 1.0.48.
+Select either image to open or download an MP4 with game audio. The first reel combines staged in-engine camera moves with recorded playtests from build 1.0.47. The second uses a scripted weapon demonstration in 1.0.48.
 
 ## The Gilded Hour · Zombies
 
