@@ -1,0 +1,10 @@
+# This public repository holds rendered media and credits only.
+/*
+!/.gitignore
+!/README.md
+!/README.fr.md
+!/CREDITS.md
+!/media/
+/media/*
+!/media/*.jpg
+!/media/*.mp4
